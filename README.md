@@ -32,7 +32,7 @@ It is the companion repository for the **Basic Robotics** course by **Shawon Roy
 
 | # | Project | Board | Concepts | Status |
 |---|---------|-------|----------|--------|
-| 01 | [🌿 Automatic Irrigation System](https://github.com/superguine/Voltvyom/tree/main/AIS) | Arduino UNO | Sensor interfacing, automation, basic control | ✅ Complete |
+| 01 | [Automatic Irrigation System](https://github.com/superguine/Voltvyom/tree/main/Projetcs/01-automatic-irrigation-system) | Arduino UNO | Sensor interfacing, automation, basic control | ✅ Complete |
 | 02 | _More coming soon_ | – | – | 🛠️ Planned |
 
 ### 🌿 01 · Automatic Irrigation System
@@ -43,7 +43,7 @@ An Arduino-based system that waters plants automatically when the soil gets dry.
 - **Components:** Arduino UNO, soil moisture sensor, water pump, transistor, LED, resistors, connecting wires.
 - **You'll learn:** analog sensor reading, driving a load with a transistor, threshold-based control.
 
-👉 [Open the project](projects/01-automatic-irrigation-system)
+👉 [Open the project](https://github.com/superguine/Voltvyom/tree/main/Projetcs/01-automatic-irrigation-system)
 
 ---
 
