@@ -8,7 +8,7 @@
 ![Level](https://img.shields.io/badge/level-beginner-brightgreen?style=flat)
 ![Simulation](https://img.shields.io/badge/Tinkercad-simulation-orange?style=flat)
 
-[Overview](#-overview) · [Parts list](#-parts-list) · [Wiring](#-wiring) · [Code](#-code) · [Run it](#-how-to-run-it) · [Notes](#-notes-for-a-real-build) · [Links](#-useful-links)
+[Overview](#-overview) · [Parts list](#-parts-list) · [Wiring](#-wiring) · [Code](#-code) · [Run it](https://github.com/superguine/Voltvyom/tree/main/Projetcs/01-automatic-irrigation-system/01-automatic-irrigation-system#%EF%B8%8F-how-to-run-it) · [Notes](https://github.com/superguine/Voltvyom/tree/main/Projetcs/01-automatic-irrigation-system/01-automatic-irrigation-system#%EF%B8%8F-notes-for-a-real-build) · [Links](#-useful-links)
 
 </div>
 
