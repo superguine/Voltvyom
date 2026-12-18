@@ -174,7 +174,7 @@ The Tinkercad model is great for learning. A few changes make it safer and more 
 
 <div align="center">
 
-⬅️ [Back to all Voltvyom projects](../../README.md)
+⬅️ [Back to all Voltvyom projects](https://github.com/superguine/Voltvyom#-projects)
 
 **Voltvyom by RoyTech Prototypes** · Released under the [MIT License](../../LICENSE)
 
